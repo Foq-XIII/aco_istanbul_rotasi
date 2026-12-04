@@ -1,0 +1,14 @@
+# Gizli API anahtarlari
+.env
+.streamlit/secrets.toml
+
+# Uretilen grafik ciktilari
+figure/
+
+# Python ve IDE artiklari
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+.DS_Store
